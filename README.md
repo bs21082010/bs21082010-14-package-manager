@@ -8,6 +8,9 @@ A tiny package manager with registry, dependency resolution, install/remove, and
 - **Category:** University-grade mini systems project
 - **Language:** Python 3
 
+## GitHub repository
+https://github.com/bs21082010/bs21082010-14-package-manager
+
 ## Repository structure
 - Source code: `pkg.py`
 - `run.sh` / `test.sh` — executable entrypoints
