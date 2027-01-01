@@ -1,13 +1,13 @@
-.PHONY: run test lint clean
+.PHONY: build run test clean
+
+build:
+	dotnet build
 
 run:
-	python3 pkg.py
+	bash ./run.sh
 
 test:
-	python3 pkg.py
-
-lint:
-	@python3 -m py_compile *.py 2>/dev/null || true
+	bash ./test.sh
 
 clean:
-	rm -rf __pycache__ *.pyc *.bin
+	rm -rf bin obj

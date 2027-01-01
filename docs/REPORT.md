@@ -12,12 +12,13 @@ Design and implement a minimal but working **package manager** to demonstrate co
 A tiny package manager with registry, dependency resolution, install/remove, and local package DB.
 
 ### Key components
-- Main implementation: `pkg.py`
-- Test harness: `tests/test_smoke.py` (subprocess-based, black-box)
+- Main implementation: `Program.cs` (`Project.csproj` project file)
+- Test harness: `tests/test_smoke.sh` (shell-based, black-box, runs `test.sh`)
 - Executable entrypoints: `run.sh`, `test.sh`, `Makefile`
 
 ## 4. Implementation details
-- Language/runtime: Python 3 (standard library)
+- Language/runtime: C# / .NET 10 (standard library / BCL only)
+- Requirements: .NET 10 SDK
 - Approach: small, readable, dependency-light implementation suitable for coursework demonstration.
 - Deterministic demo output included for verification.
 
